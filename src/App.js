@@ -17,7 +17,7 @@ const modules = [
 function App() {
   const [current, setCurrent] = useState(null); // null = dashboard, number = lesson index
   const [xp, setXp] = useState(0);
-  const [streak, setStreak] = useState(0);
+  const [streak] = useState(0); // <-- fixed: removed unused setStreak
   const [completedLessons, setCompletedLessons] = useState([]);
   const [unlockedRules, setUnlockedRules] = useState([]);
   const [openModules, setOpenModules] = useState({});
